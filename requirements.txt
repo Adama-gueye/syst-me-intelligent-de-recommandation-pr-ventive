@@ -1,0 +1,6 @@
+cassandra-driver
+neo4j
+redis
+streamlit
+pandas
+numpy
